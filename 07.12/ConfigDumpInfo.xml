@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Catalog.Контрагенты" id="19c9fc96-0d76-430a-8712-2b867d4703ee" configVersion="09aef99455c5cb4f960c218c2767e40300000000"/>
+		<Metadata name="Catalog.Товары" id="1a7127a7-886f-4d8f-bb2f-b56c0d3d97bd" configVersion="d25069df273bfe4084d5d6d8a48d306200000000"/>
+		<Metadata name="CommonPicture.Бухгалтерия" id="db98feac-1083-4f0a-b5d8-35181a8d2fef" configVersion="fb7a0b84bbd7d64e891ca59e840793da00000000"/>
+		<Metadata name="CommonPicture.Бухгалтерия.Picture" id="db98feac-1083-4f0a-b5d8-35181a8d2fef.0" configVersion="6d96ca55a7f25949897c7300f4ec669300000000"/>
+		<Metadata name="CommonPicture.ОказаниеУслуг" id="5f692f18-d1a4-4a7c-b350-4c74819c71a6" configVersion="a0ac0ab76e71ec41b77a26a88909e3ff00000000"/>
+		<Metadata name="CommonPicture.ОказаниеУслуг.Picture" id="5f692f18-d1a4-4a7c-b350-4c74819c71a6.0" configVersion="fa0cdb7a596cbb46be69e2c90495c24a00000000"/>
+		<Metadata name="CommonPicture.Предприятие" id="0939701f-9d72-4b4e-8ca5-60165befce2f" configVersion="a5fa44dff6d24e4eb6fda129cae5062f00000000"/>
+		<Metadata name="CommonPicture.Предприятие.Picture" id="0939701f-9d72-4b4e-8ca5-60165befce2f.0" configVersion="03c80ba867295f46929b96c2cc177dfb00000000"/>
+		<Metadata name="CommonPicture.РасчетЗарплаты" id="b6e66e7f-9f86-42ea-90c2-7076abea4594" configVersion="542e700bc3b6194799cf5427e3a7d14500000000"/>
+		<Metadata name="CommonPicture.РасчетЗарплаты.Picture" id="b6e66e7f-9f86-42ea-90c2-7076abea4594.0" configVersion="7edfa4d6e9e8d64dbaed860e04e84f1b00000000"/>
+		<Metadata name="CommonPicture.УчетМатериалов" id="6ecf02e3-9865-446b-8873-3ed12a2b8988" configVersion="bb15a814aa206543a458441e8101165600000000"/>
+		<Metadata name="CommonPicture.УчетМатериалов.Picture" id="6ecf02e3-9865-446b-8873-3ed12a2b8988.0" configVersion="a71a21891d8459449ae0d8c86087be2c00000000"/>
+		<Metadata name="Configuration.ПособиеДляНачинающих" id="3e2df440-27ef-47b5-b2e1-f9015dbcab5c" configVersion="886d9a0171a9654cb1d3f7bfbb8f8b5500000000"/>
+		<Metadata name="Configuration.ПособиеДляНачинающих.CommandInterface" id="7f5cb752-c991-4265-973e-980771619cf6.a" configVersion="b58fb5674d85ee409ca0e7b7e5af139600000000"/>
+		<Metadata name="Document.Поступление" id="c2667abf-5e2c-475b-9906-23d373199b91" configVersion="2894228264adea40b252837b2720b87d00000000"/>
+		<Metadata name="Document.Реализация" id="0ba7b066-afe9-46bd-9288-97e01e0d317b" configVersion="226a4ebdda7235439c82ca2010c2d34200000000"/>
+		<Metadata name="Language.Русский" id="6f3610cf-48b0-4bcc-aef2-d5f4f0e16bfe" configVersion="7df8164b914313419ef3a53813a372a100000000"/>
+		<Metadata name="Subsystem.Бухгалтерия" id="6fd49a7a-ac51-406b-8a2c-7c4765087592" configVersion="1ca733350965ab4195e9713bfc56025400000000"/>
+		<Metadata name="Subsystem.ОказаниеУслуг" id="55db3eea-4221-4f6d-b80d-a432d6614d5c" configVersion="10e61631dd10e747b0332a4bc97b9ff500000000"/>
+		<Metadata name="Subsystem.Предприятие" id="6fde58fb-3150-4c4b-a6ef-60f3db4fbe9d" configVersion="5c78417bbc39ff47804ccf1a9524d04800000000"/>
+		<Metadata name="Subsystem.РасчетЗарплаты" id="32008f9e-6a53-43bb-8bc8-13b762fff221" configVersion="1364b1ce8da7934d99b64552dd41e7b800000000"/>
+		<Metadata name="Subsystem.УчетМатериалов" id="24d068e3-e38f-460d-b1b7-2540090bad5e" configVersion="75d1bcae1f4ab741a35fc1e5d5e87a9100000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
